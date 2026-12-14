@@ -1,0 +1,44 @@
+ABCD Private Limited
+Regd. Off.: Delhi
+Wh. Add.: Bengalore
+CIN :
+Tel No. :
+TAX INVOICE
+(As Per GST Rules, 2017)
+(Original for Recipient)
+Bill Number ABCD/26-27/0011732 Billed To: XYZ Limited
+Date 08-12-2020 Address 0
+0
+Place of Supply Uttar Pradesh Lucknow
+Purchase Order No. 0
+State Uttar Pradesh State Code 09
+PAN No. 0 GST No. 0
+CGST SGST IGST
+HSN /SAC Total with
+Sr. No. Description Amount of Service Discount Taxable Value
+Code Rate Amount Rate Amount Rate Amount Tax
+1 9967 Rental Service Charges - as per details overleaf 9,780.00 9,780.00 9% 880.20 9% 880.20 0% - 11,540.40
+Round Off -0.40
+Total 9,780.00 - 9,780.00 880.20 880.20 - 11,540.00
+Amount in words : Rupees Eleven Thousand Five Hundred Forty Only
+Whether Tax is Payable on Reverse Charge: No
+All Figures are in Rupees For ABCD Private Limited
+This is computer generated invoice, hence not required physical signature.
+Authorized Signatory
+MSME Registration Number
+Permanent Account Number ABCDE1111F
+Goods & Services Tax Registration Number 09ABCDE1111F2Z2
+BANK DETAILS
+Bank Name
+Account Number / IFS Code
+Type of Account
+Beneficiary Name ABCD Private Limited
+Client Name XYZ Limited
+Invoice Number ABCD/26-27/0011732
+Invoice Date 08-12-2020
+Place of Supply Uttar Pradesh
+Work Orders Period Count of
+Sr. No. Department Rate Minimum Amount
+No. Date Boxes
+1 XYZ Limited 01-04-2026 30-11-2026 4 89.00 2.50 9 ,780.00
+9 ,780.00

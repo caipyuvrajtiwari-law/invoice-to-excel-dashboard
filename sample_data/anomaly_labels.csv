@@ -1,0 +1,7 @@
+file_name,invoice_number,label,intentional_issue
+invoice_01_ABCD-1001.pdf,ABCD-1001,normal,No intentional anomaly.
+invoice_02_ABCD-1002.pdf,ABCD-1002,normal,No intentional anomaly.
+invoice_03_ABCD-1003.pdf,ABCD-1003,anomaly,"Line items sum to Rs. 10,000, but the stated subtotal is Rs. 12,000."
+invoice_04_ABCD-1004.pdf,ABCD-1004,anomaly,"Unusually high invoice amount relative to the other sample invoices; an outlier candidate, not proof of fraud."
+invoice_05_ABCD-1005.pdf,ABCD-1005,normal,No intentional anomaly.
+invoice_06_ABCD-1002.pdf,ABCD-1002,anomaly,"Invoice number ABCD-1002 repeats the number dated 08-Apr-2026, with a different customer and amounts."
