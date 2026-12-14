@@ -1,6 +1,6 @@
 # Invoice PDF → Excel Sales Dashboard
 
-[![tests](https://github.com/<caipyuvrajtiwari-law>/invoice-to-excel-dashboard/actions/workflows/tests.yml/badge.svg)](https://github.com/<caipyuvrajtiwari-law>/invoice-to-excel-dashboard/actions)
+[![tests](https://github.com/caipyuvrajtiwari-law/invoice-to-excel-dashboard/actions/workflows/tests.yml/badge.svg)](https://github.com/caipyuvrajtiwari-law/invoice-to-excel-dashboard/actions)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
@@ -8,7 +8,7 @@ A Python application that reads a folder of **PDF sales invoices** and produces 
 **Excel workbook**: a dashboard with KPI cards, dropdown filters and three interactive charts, plus linked
 invoice-wise and customer-wise sheets and automatic data-quality / anomaly checks.
 
-> **AICA Level 2 project** · Author: `<caipyuvrajtiwari-law>` · Date: December 2026
+> **AICA Level 2 project** · Author: `caipyuvrajtiwari-law` · Date: December 2026
 
 ![Dashboard](docs/dashboard.png)
 
@@ -49,7 +49,7 @@ Chart 2 to the Customer filter, Chart 3 and the KPI cards to both.
 Requires **Python 3.10+** (Tkinter ships with the python.org installers; on Ubuntu: `sudo apt install python3-tk`).
 
 ```bash
-git clone https://github.com/<your-username>/invoice-to-excel-dashboard.git
+git clone https://github.com/caipyuvrajtiwari-law/invoice-to-excel-dashboard.git
 cd invoice-to-excel-dashboard
 python -m venv venv
 venv\Scripts\activate          # macOS / Linux: source venv/bin/activate
