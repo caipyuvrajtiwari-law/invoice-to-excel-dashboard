@@ -10,6 +10,8 @@ invoice-wise and customer-wise sheets and automatic data-quality / anomaly check
 
 > **AICA Level 2 project** · Author: `caipyuvrajtiwari-law` · Date: December 2026
 
+**Windows users:** download `YTCOInvoiceDashboard.exe` from the [latest release](https://github.com/caipyuvrajtiwari-law/invoice-to-excel-dashboard/releases/latest). No Python needed. If Windows SmartScreen warns you, choose *More info*, then *Run anyway*.
+
 ![Dashboard](docs/dashboard.png)
 
 *Generated from the six synthetic invoices in `sample_data/`. Open [`docs/Sample_Sales_Dashboard.xlsx`](docs/Sample_Sales_Dashboard.xlsx) to try the filters.*
